@@ -1,0 +1,7 @@
+name = input("What is your name?: ")
+year = input("What year were you born in?: ")
+print("Hello, nice to meet you" , name )
+year = int(year)
+age = ( 2025 - year )
+age = int(age)
+print("You are" , age , "in 2025")
